@@ -406,3 +406,21 @@ The application provides:
 ---
 
 
+## 👨‍💻 Developer
+
+**Lakshya Bhatt**
+
+B.Tech – Computer Science and Engineering
+
+Graphic Era Hill University, Dehradun
+
+**Project:** DRDO Internship – Phase 2
+**Focus:** Two Line Element Set Crossmatching
+
+---
+<p align="center">
+  <b>Developed as part of my DRDO Internship Project.</b>
+  
+</p>
+
+
