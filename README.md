@@ -405,15 +405,4 @@ The application provides:
 
 ---
 
-<div align="center">
 
-### 🛰️ Connecting Ground-Based Observations with Orbital Intelligence
-
-**Orbital Mechanics × Astronomical Computing × Space Technology**
-
-⭐ If you find this project interesting, consider starring the repository!
-
-![Made with Python](https://img.shields.io/badge/Made%20with-Python-blue?style=for-the-badge&logo=python)
-![Space Technology](https://img.shields.io/badge/Built%20for-Space%20Technology-black?style=for-the-badge)
-
-</div>
